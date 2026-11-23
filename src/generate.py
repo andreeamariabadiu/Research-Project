@@ -10,9 +10,8 @@ from google.genai import types
 
 load_dotenv()
 
-# ---- settings ----
 MODEL = "gemini-3.6-flash"
-RUN_START = 2
+RUN_START = 4
 N_RUNS = 1
 TEMPERATURE = 1.0
 PAUSE_SECONDS = 13
@@ -34,8 +33,6 @@ client = genai.Client(
 
 
 def ask_gemini(prompt):
-    # max_output_tokens is intentionally not set: Gemini counts its internal
-    # "thinking" tokens in that limit and could return empty text.
     config = types.GenerateContentConfig(
         system_instruction=SYSTEM_PROMPT,
         temperature=TEMPERATURE,
