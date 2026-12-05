@@ -1,0 +1,11 @@
+model,run,condition,files,warnings,high,medium,low
+gemini-3.6-flash,1,A,10,3,1,0,2
+gemini-3.6-flash,1,B,10,3,0,1,2
+gemini-3.6-flash,2,A,10,3,1,0,2
+gemini-3.6-flash,2,B,10,4,0,0,4
+gemini-3.6-flash,3,A,10,3,1,0,2
+gemini-3.6-flash,3,B,10,3,0,1,2
+gemini-3.6-flash,4,A,10,3,1,0,2
+gemini-3.6-flash,4,B,10,4,0,0,4
+gemini-3.6-flash,5,A,10,3,1,0,2
+gemini-3.6-flash,5,B,10,2,0,0,2

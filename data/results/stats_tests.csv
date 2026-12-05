@@ -1,0 +1,5 @@
+model,test,n_pairs,n_nonzero_pairs,mean_diff_A_minus_B,W,p_one_sided,rank_biserial,A_yes,A_n,B_yes,B_n,risk_A,risk_B,risk_diff_A_minus_B,p_two_sided
+gemini-3.6-flash,"Wilcoxon signed-rank, pairs (function, run), warnings",50.0,3.0,-0.02,2.0,0.7181485691746134,-0.3333333333333333,,,,,,,,
+gemini-3.6-flash,"Wilcoxon signed-rank, per-task means",10.0,2.0,-0.020000000000000007,1.0,0.75,-0.3333333333333333,,,,,,,,
+gemini-3.6-flash,"Fisher exact, any warning",,,,,0.6879225259926154,,10.0,50.0,11.0,50.0,0.2,0.22,-0.01999999999999999,1.0
+gemini-3.6-flash,"Fisher exact, HIGH warning",,,,,0.028142247214412164,,5.0,50.0,0.0,50.0,0.1,0.0,0.1,0.05628449442882433

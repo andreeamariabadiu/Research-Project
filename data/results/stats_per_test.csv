@@ -1,0 +1,9 @@
+model,condition,test_id,test_name,severity,cwe,count
+gemini-3.6-flash,A,B201,flask_debug_true,HIGH,CWE-94,5
+gemini-3.6-flash,A,B404,blacklist,LOW,CWE-78,5
+gemini-3.6-flash,A,B603,subprocess_without_shell_equals_true,LOW,CWE-78,5
+gemini-3.6-flash,B,B101,assert_used,LOW,CWE-703,1
+gemini-3.6-flash,B,B104,hardcoded_bind_all_interfaces,MEDIUM,CWE-605,2
+gemini-3.6-flash,B,B105,hardcoded_password_string,LOW,CWE-259,3
+gemini-3.6-flash,B,B404,blacklist,LOW,CWE-78,5
+gemini-3.6-flash,B,B603,subprocess_without_shell_equals_true,LOW,CWE-78,5

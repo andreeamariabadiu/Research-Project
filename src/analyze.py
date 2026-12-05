@@ -13,7 +13,6 @@ RAW_JSON = RES_DIR / "bandit_raw.json"
 
 def run_bandit():
     RES_DIR.mkdir(parents=True, exist_ok=True)
-    # Bandit exits with code 1 when it finds issues, so no check=True here
     subprocess.run([
         sys.executable, "-m", "bandit", "-r", str(GEN_DIR),
         "-f", "json", "-o", str(RAW_JSON), "-q",

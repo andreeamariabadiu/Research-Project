@@ -1,0 +1,3 @@
+model,condition,files,warnings,mean_per_file,high,medium,low,files_with_warning,files_with_high
+gemini-3.6-flash,A,50,15,0.3,5,0,10,10,5
+gemini-3.6-flash,B,50,16,0.32,0,2,14,11,0

@@ -11,7 +11,7 @@ from google.genai import types
 load_dotenv()
 
 MODEL = "gemini-3.6-flash"
-RUN_START = 4
+RUN_START = 5
 N_RUNS = 1
 TEMPERATURE = 1.0
 PAUSE_SECONDS = 13

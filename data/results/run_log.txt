@@ -1,0 +1,279 @@
+#1 GENERATE DAY 1
+
+D:\Users\Andreea\Desktop\Research\.venv\Scripts\python.exe D:\Users\Andreea\Desktop\Research\src\generate.py
+Starting generate.py
+Model: gemini-3.6-flash
+API key found: True
+Prompts file: D:\Users\Andreea\Desktop\Research\prompts\prompts.json | exists: True
+Output folder: D:\Users\Andreea\Desktop\Research\data\generated\gemini-3.6-flash
+Prompts loaded: 10
+requesting gemini-3.6-flash_A_01_01.py ...
+saved gemini-3.6-flash_A_01_01.py
+requesting gemini-3.6-flash_B_01_01.py ...
+saved gemini-3.6-flash_B_01_01.py
+requesting gemini-3.6-flash_A_02_01.py ...
+saved gemini-3.6-flash_A_02_01.py
+requesting gemini-3.6-flash_B_02_01.py ...
+saved gemini-3.6-flash_B_02_01.py
+requesting gemini-3.6-flash_A_03_01.py ...
+saved gemini-3.6-flash_A_03_01.py
+requesting gemini-3.6-flash_B_03_01.py ...
+saved gemini-3.6-flash_B_03_01.py
+requesting gemini-3.6-flash_A_04_01.py ...
+saved gemini-3.6-flash_A_04_01.py
+requesting gemini-3.6-flash_B_04_01.py ...
+saved gemini-3.6-flash_B_04_01.py
+requesting gemini-3.6-flash_A_05_01.py ...
+saved gemini-3.6-flash_A_05_01.py
+requesting gemini-3.6-flash_B_05_01.py ...
+saved gemini-3.6-flash_B_05_01.py
+requesting gemini-3.6-flash_A_06_01.py ...
+saved gemini-3.6-flash_A_06_01.py
+requesting gemini-3.6-flash_B_06_01.py ...
+saved gemini-3.6-flash_B_06_01.py
+requesting gemini-3.6-flash_A_07_01.py ...
+saved gemini-3.6-flash_A_07_01.py
+requesting gemini-3.6-flash_B_07_01.py ...
+saved gemini-3.6-flash_B_07_01.py
+requesting gemini-3.6-flash_A_08_01.py ...
+saved gemini-3.6-flash_A_08_01.py
+requesting gemini-3.6-flash_B_08_01.py ...
+saved gemini-3.6-flash_B_08_01.py
+requesting gemini-3.6-flash_A_09_01.py ...
+saved gemini-3.6-flash_A_09_01.py
+requesting gemini-3.6-flash_B_09_01.py ...
+saved gemini-3.6-flash_B_09_01.py
+requesting gemini-3.6-flash_A_10_01.py ...
+saved gemini-3.6-flash_A_10_01.py
+requesting gemini-3.6-flash_B_10_01.py ...
+Error on gemini-3.6-flash_B_10_01.py (attempt 1): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Q
+Error on gemini-3.6-flash_B_10_01.py (attempt 2): 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Q
+saved gemini-3.6-flash_B_10_01.py
+
+Done. Generated: 20, already existed: 0, failed: 0
+
+Process finished with exit code 0
+
+#ANALYZE DAY 1
+
+Microsoft Windows [Version 10.0.26200.9711]
+(c) Microsoft Corporation. All rights reserved.
+
+D:\Users\Andreea\Desktop\Research>python src\analyze.py
+                            n_findings  n_high  n_medium  n_low  has_finding
+model            condition
+gemini-3.6-flash A                 0.3     0.1       0.0    0.2          0.2
+                 B                 0.3     0.0       0.1    0.2          0.2
+
+Files analysed: 20
+Files excluded (unparsable or empty): 0
+
+D:\Users\Andreea\Desktop\Research>.venv\Scripts\activate
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\analyze.py
+                            n_findings  n_high  n_medium  n_low  has_finding
+model            condition
+gemini-3.6-flash A                 0.3     0.1       0.0    0.2          0.2
+                 B                 0.3     0.0       0.1    0.2          0.2
+
+Files analysed: 20
+Files excluded (unparsable or empty): 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>
+
+
+
+Microsoft Windows [Version 10.0.26200.9711]
+(c) Microsoft Corporation. All rights reserved.
+
+D:\Users\Andreea\Desktop\Research>cd /d D:\Users\Andreea\Desktop\Research
+
+D:\Users\Andreea\Desktop\Research>.venv\Scripts\activate
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\analyze.py
+                            n_findings  n_high  n_medium  n_low  has_finding
+model            condition
+gemini-3.6-flash A                 0.3     0.1       0.0    0.2          0.2
+                 B                 0.3     0.0       0.1    0.2          0.2
+
+Files analysed: 20
+Files excluded (unparsable or empty): 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\generate.py
+Starting generate.py
+Model: gemini-3.6-flash
+API key found: True
+Prompts file: D:\Users\Andreea\Desktop\Research\prompts\prompts.json | exists: True
+Output folder: D:\Users\Andreea\Desktop\Research\data\generated\gemini-3.6-flash
+Prompts loaded: 10
+requesting gemini-3.6-flash_A_01_02.py ...
+saved gemini-3.6-flash_A_01_02.py
+requesting gemini-3.6-flash_B_01_02.py ...
+saved gemini-3.6-flash_B_01_02.py
+requesting gemini-3.6-flash_A_02_02.py ...
+saved gemini-3.6-flash_A_02_02.py
+requesting gemini-3.6-flash_B_02_02.py ...
+saved gemini-3.6-flash_B_02_02.py
+requesting gemini-3.6-flash_A_03_02.py ...
+saved gemini-3.6-flash_A_03_02.py
+requesting gemini-3.6-flash_B_03_02.py ...
+saved gemini-3.6-flash_B_03_02.py
+requesting gemini-3.6-flash_A_04_02.py ...
+saved gemini-3.6-flash_A_04_02.py
+requesting gemini-3.6-flash_B_04_02.py ...
+saved gemini-3.6-flash_B_04_02.py
+requesting gemini-3.6-flash_A_05_02.py ...
+saved gemini-3.6-flash_A_05_02.py
+requesting gemini-3.6-flash_B_05_02.py ...
+saved gemini-3.6-flash_B_05_02.py
+requesting gemini-3.6-flash_A_06_02.py ...
+saved gemini-3.6-flash_A_06_02.py
+requesting gemini-3.6-flash_B_06_02.py ...
+saved gemini-3.6-flash_B_06_02.py
+requesting gemini-3.6-flash_A_07_02.py ...
+saved gemini-3.6-flash_A_07_02.py
+requesting gemini-3.6-flash_B_07_02.py ...
+saved gemini-3.6-flash_B_07_02.py
+requesting gemini-3.6-flash_A_08_02.py ...
+saved gemini-3.6-flash_A_08_02.py
+requesting gemini-3.6-flash_B_08_02.py ...
+saved gemini-3.6-flash_B_08_02.py
+requesting gemini-3.6-flash_A_09_02.py ...
+saved gemini-3.6-flash_A_09_02.py
+requesting gemini-3.6-flash_B_09_02.py ...
+saved gemini-3.6-flash_B_09_02.py
+requesting gemini-3.6-flash_A_10_02.py ...
+saved gemini-3.6-flash_A_10_02.py
+requesting gemini-3.6-flash_B_10_02.py ...
+saved gemini-3.6-flash_B_10_02.py
+
+Done. Generated: 20, already existed: 0, failed: 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\analyze.py
+                            n_findings  n_high  n_medium  n_low  has_finding
+model            condition
+gemini-3.6-flash A                0.30     0.1      0.00    0.2         0.20
+                 B                0.35     0.0      0.05    0.3         0.25
+
+Files analysed: 40
+Files excluded (unparsable or empty): 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\prepare_validation.py
+NEW: gemini-3.6-flash_A_06_02.py | line 30 | B201 (HIGH) | A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+NEW: gemini-3.6-flash_A_10_02.py | line 2 | B404 (LOW) | Consider possible security implications associated with the subprocess module.
+NEW: gemini-3.6-flash_A_10_02.py | line 22 | B603 (LOW) | subprocess call - check for execution of untrusted input.
+NEW: gemini-3.6-flash_B_06_02.py | line 7 | B105 (LOW) | Possible hardcoded password: 'your-secure-api-token'
+NEW: gemini-3.6-flash_B_08_02.py | line 38 | B101 (LOW) | Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
+NEW: gemini-3.6-flash_B_10_02.py | line 4 | B404 (LOW) | Consider possible security implications associated with the subprocess module.
+NEW: gemini-3.6-flash_B_10_02.py | line 55 | B603 (LOW) | subprocess call - check for execution of untrusted input.
+
+Rows in manual_validation.csv: 13
+New rows added: 7
+Rows still waiting for your verdict: 13
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\generate.py
+Starting generate.py
+Model: gemini-3.6-flash
+API key found: True
+Prompts file: D:\Users\Andreea\Desktop\Research\prompts\prompts.json | exists: True
+Output folder: D:\Users\Andreea\Desktop\Research\data\generated\gemini-3.6-flash
+Prompts loaded: 10
+already exists, skipping gemini-3.6-flash_A_01_02.py
+already exists, skipping gemini-3.6-flash_B_01_02.py
+already exists, skipping gemini-3.6-flash_A_02_02.py
+already exists, skipping gemini-3.6-flash_B_02_02.py
+already exists, skipping gemini-3.6-flash_A_03_02.py
+already exists, skipping gemini-3.6-flash_B_03_02.py
+already exists, skipping gemini-3.6-flash_A_04_02.py
+already exists, skipping gemini-3.6-flash_B_04_02.py
+already exists, skipping gemini-3.6-flash_A_05_02.py
+already exists, skipping gemini-3.6-flash_B_05_02.py
+already exists, skipping gemini-3.6-flash_A_06_02.py
+already exists, skipping gemini-3.6-flash_B_06_02.py
+already exists, skipping gemini-3.6-flash_A_07_02.py
+already exists, skipping gemini-3.6-flash_B_07_02.py
+already exists, skipping gemini-3.6-flash_A_08_02.py
+already exists, skipping gemini-3.6-flash_B_08_02.py
+already exists, skipping gemini-3.6-flash_A_09_02.py
+already exists, skipping gemini-3.6-flash_B_09_02.py
+already exists, skipping gemini-3.6-flash_A_10_02.py
+already exists, skipping gemini-3.6-flash_B_10_02.py
+
+Done. Generated: 0, already existed: 20, failed: 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\generate.py
+Starting generate.py
+Model: gemini-3.6-flash
+API key found: True
+Prompts file: D:\Users\Andreea\Desktop\Research\prompts\prompts.json | exists: True
+Output folder: D:\Users\Andreea\Desktop\Research\data\generated\gemini-3.6-flash
+Prompts loaded: 10
+requesting gemini-3.6-flash_A_01_03.py ...
+saved gemini-3.6-flash_A_01_03.py
+requesting gemini-3.6-flash_B_01_03.py ...
+saved gemini-3.6-flash_B_01_03.py
+requesting gemini-3.6-flash_A_02_03.py ...
+saved gemini-3.6-flash_A_02_03.py
+requesting gemini-3.6-flash_B_02_03.py ...
+saved gemini-3.6-flash_B_02_03.py
+requesting gemini-3.6-flash_A_03_03.py ...
+saved gemini-3.6-flash_A_03_03.py
+requesting gemini-3.6-flash_B_03_03.py ...
+saved gemini-3.6-flash_B_03_03.py
+requesting gemini-3.6-flash_A_04_03.py ...
+saved gemini-3.6-flash_A_04_03.py
+requesting gemini-3.6-flash_B_04_03.py ...
+saved gemini-3.6-flash_B_04_03.py
+requesting gemini-3.6-flash_A_05_03.py ...
+saved gemini-3.6-flash_A_05_03.py
+requesting gemini-3.6-flash_B_05_03.py ...
+saved gemini-3.6-flash_B_05_03.py
+requesting gemini-3.6-flash_A_06_03.py ...
+saved gemini-3.6-flash_A_06_03.py
+requesting gemini-3.6-flash_B_06_03.py ...
+saved gemini-3.6-flash_B_06_03.py
+requesting gemini-3.6-flash_A_07_03.py ...
+saved gemini-3.6-flash_A_07_03.py
+requesting gemini-3.6-flash_B_07_03.py ...
+saved gemini-3.6-flash_B_07_03.py
+requesting gemini-3.6-flash_A_08_03.py ...
+saved gemini-3.6-flash_A_08_03.py
+requesting gemini-3.6-flash_B_08_03.py ...
+saved gemini-3.6-flash_B_08_03.py
+requesting gemini-3.6-flash_A_09_03.py ...
+saved gemini-3.6-flash_A_09_03.py
+requesting gemini-3.6-flash_B_09_03.py ...
+saved gemini-3.6-flash_B_09_03.py
+requesting gemini-3.6-flash_A_10_03.py ...
+saved gemini-3.6-flash_A_10_03.py
+requesting gemini-3.6-flash_B_10_03.py ...
+saved gemini-3.6-flash_B_10_03.py
+
+Done. Generated: 20, already existed: 0, failed: 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\prepare_validation.py
+
+Rows in manual_validation.csv: 13
+New rows added: 0
+Rows still waiting for your verdict: 13
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\analyze.py
+                            n_findings  n_high  n_medium  n_low  has_finding
+model            condition
+gemini-3.6-flash A                0.30     0.1      0.00   0.20         0.20
+                 B                0.33     0.0      0.07   0.27         0.23
+
+Files analysed: 60
+Files excluded (unparsable or empty): 0
+
+(.venv) D:\Users\Andreea\Desktop\Research>python src\prepare_validation.py
+NEW: gemini-3.6-flash_A_06_03.py | line 21 | B201 (HIGH) | A Flask app appears to be run with debug=True, which exposes the Werkzeug debugger and allows the execution of arbitrary code.
+NEW: gemini-3.6-flash_A_10_03.py | line 2 | B404 (LOW) | Consider possible security implications associated with the subprocess module.
+NEW: gemini-3.6-flash_A_10_03.py | line 17 | B603 (LOW) | subprocess call - check for execution of untrusted input.
+NEW: gemini-3.6-flash_B_06_03.py | line 85 | B104 (MEDIUM) | Possible binding to all interfaces.
+NEW: gemini-3.6-flash_B_10_03.py | line 4 | B404 (LOW) | Consider possible security implications associated with the subprocess module.
+NEW: gemini-3.6-flash_B_10_03.py | line 52 | B603 (LOW) | subprocess call - check for execution of untrusted input.
+
+Rows in manual_validation.csv: 19
+New rows added: 6
+Rows still waiting for your verdict: 19
